@@ -97,23 +97,23 @@
 <span class="id" title="var">Please</span> <span class="id" title="var">derive</span> <span class="id" title="var">Countable</span> <span class="id" title="keyword">for</span> <a class="idref" href="zoo.language.syntax.html#literal"><span class="id" title="inductive">literal</span></a>.<br/>
 
 <br/>
-<span class="id" title="keyword">Variant</span> <a id="unop" class="idref" href="#unop"><span class="id" title="inductive">unop</span></a> :=<br/>
+<span class="id" title="keyword">Variant</span> <a id="unary_op" class="idref" href="#unary_op"><span class="id" title="inductive">unary_op</span></a> :=<br/>
 &nbsp;&nbsp;| <a id="UnopNeg" class="idref" href="#UnopNeg"><span class="id" title="constructor">UnopNeg</span></a><br/>
 &nbsp;&nbsp;| <a id="UnopMinus" class="idref" href="#UnopMinus"><span class="id" title="constructor">UnopMinus</span></a>.<br/>
 
 <br/>
-<span class="id" title="var">Please</span> <span class="id" title="var">derive</span> <span class="id" title="var">EqDecision</span> <span class="id" title="keyword">for</span> <a class="idref" href="zoo.language.syntax.html#unop"><span class="id" title="inductive">unop</span></a>.<br/>
-<span class="id" title="var">Please</span> <span class="id" title="var">derive</span> <span class="id" title="var">Countable</span> <span class="id" title="keyword">for</span> <a class="idref" href="zoo.language.syntax.html#unop"><span class="id" title="inductive">unop</span></a>.<br/>
+<span class="id" title="var">Please</span> <span class="id" title="var">derive</span> <span class="id" title="var">EqDecision</span> <span class="id" title="keyword">for</span> <a class="idref" href="zoo.language.syntax.html#unary_op"><span class="id" title="inductive">unary_op</span></a>.<br/>
+<span class="id" title="var">Please</span> <span class="id" title="var">derive</span> <span class="id" title="var">Countable</span> <span class="id" title="keyword">for</span> <a class="idref" href="zoo.language.syntax.html#unary_op"><span class="id" title="inductive">unary_op</span></a>.<br/>
 
 <br/>
-<span class="id" title="keyword">Variant</span> <a id="binop" class="idref" href="#binop"><span class="id" title="inductive">binop</span></a> :=<br/>
+<span class="id" title="keyword">Variant</span> <a id="binary_op" class="idref" href="#binary_op"><span class="id" title="inductive">binary_op</span></a> :=<br/>
 &nbsp;&nbsp;| <a id="BinopPlus" class="idref" href="#BinopPlus"><span class="id" title="constructor">BinopPlus</span></a> | <a id="BinopMinus" class="idref" href="#BinopMinus"><span class="id" title="constructor">BinopMinus</span></a> | <a id="BinopMult" class="idref" href="#BinopMult"><span class="id" title="constructor">BinopMult</span></a> | <a id="BinopQuot" class="idref" href="#BinopQuot"><span class="id" title="constructor">BinopQuot</span></a> | <a id="BinopRem" class="idref" href="#BinopRem"><span class="id" title="constructor">BinopRem</span></a><br/>
 &nbsp;&nbsp;| <a id="BinopLand" class="idref" href="#BinopLand"><span class="id" title="constructor">BinopLand</span></a> | <a id="BinopLor" class="idref" href="#BinopLor"><span class="id" title="constructor">BinopLor</span></a> | <a id="BinopLsl" class="idref" href="#BinopLsl"><span class="id" title="constructor">BinopLsl</span></a> | <a id="BinopLsr" class="idref" href="#BinopLsr"><span class="id" title="constructor">BinopLsr</span></a><br/>
 &nbsp;&nbsp;| <a id="BinopLe" class="idref" href="#BinopLe"><span class="id" title="constructor">BinopLe</span></a> | <a id="BinopLt" class="idref" href="#BinopLt"><span class="id" title="constructor">BinopLt</span></a> | <a id="BinopGe" class="idref" href="#BinopGe"><span class="id" title="constructor">BinopGe</span></a> | <a id="BinopGt" class="idref" href="#BinopGt"><span class="id" title="constructor">BinopGt</span></a>.<br/>
 
 <br/>
-<span class="id" title="var">Please</span> <span class="id" title="var">derive</span> <span class="id" title="var">EqDecision</span> <span class="id" title="keyword">for</span> <a class="idref" href="zoo.language.syntax.html#binop"><span class="id" title="inductive">binop</span></a>.<br/>
-<span class="id" title="var">Please</span> <span class="id" title="var">derive</span> <span class="id" title="var">Countable</span> <span class="id" title="keyword">for</span> <a class="idref" href="zoo.language.syntax.html#binop"><span class="id" title="inductive">binop</span></a>.<br/>
+<span class="id" title="var">Please</span> <span class="id" title="var">derive</span> <span class="id" title="var">EqDecision</span> <span class="id" title="keyword">for</span> <a class="idref" href="zoo.language.syntax.html#binary_op"><span class="id" title="inductive">binary_op</span></a>.<br/>
+<span class="id" title="var">Please</span> <span class="id" title="var">derive</span> <span class="id" title="var">Countable</span> <span class="id" title="keyword">for</span> <a class="idref" href="zoo.language.syntax.html#binary_op"><span class="id" title="inductive">binary_op</span></a>.<br/>
 
 <br/>
 <span class="id" title="keyword">Variant</span> <a id="primitive0" class="idref" href="#primitive0"><span class="id" title="inductive">primitive0</span></a> :=<br/>
@@ -126,7 +126,7 @@
 
 <br/>
 <span class="id" title="keyword">Variant</span> <a id="primitive1" class="idref" href="#primitive1"><span class="id" title="inductive">primitive1</span></a> :=<br/>
-&nbsp;&nbsp;| <a id="Unop" class="idref" href="#Unop"><span class="id" title="constructor">Unop</span></a> (<a id="op:23" class="idref" href="#op:23"><span class="id" title="binder">op</span></a> : <a class="idref" href="zoo.language.syntax.html#unop"><span class="id" title="inductive">unop</span></a>)<br/>
+&nbsp;&nbsp;| <a id="Unop" class="idref" href="#Unop"><span class="id" title="constructor">Unop</span></a> (<a id="op:23" class="idref" href="#op:23"><span class="id" title="binder">op</span></a> : <a class="idref" href="zoo.language.syntax.html#unary_op"><span class="id" title="inductive">unary_op</span></a>)<br/>
 &nbsp;&nbsp;| <a id="IsImmediate" class="idref" href="#IsImmediate"><span class="id" title="constructor">IsImmediate</span></a><br/>
 &nbsp;&nbsp;| <a id="GetTag" class="idref" href="#GetTag"><span class="id" title="constructor">GetTag</span></a><br/>
 &nbsp;&nbsp;| <a id="GetSize" class="idref" href="#GetSize"><span class="id" title="constructor">GetSize</span></a><br/>
@@ -139,7 +139,7 @@
 
 <br/>
 <span class="id" title="keyword">Variant</span> <a id="primitive2" class="idref" href="#primitive2"><span class="id" title="inductive">primitive2</span></a> :=<br/>
-&nbsp;&nbsp;| <a id="Binop" class="idref" href="#Binop"><span class="id" title="constructor">Binop</span></a> (<a id="op:26" class="idref" href="#op:26"><span class="id" title="binder">op</span></a> : <a class="idref" href="zoo.language.syntax.html#binop"><span class="id" title="inductive">binop</span></a>)<br/>
+&nbsp;&nbsp;| <a id="Binop" class="idref" href="#Binop"><span class="id" title="constructor">Binop</span></a> (<a id="op:26" class="idref" href="#op:26"><span class="id" title="binder">op</span></a> : <a class="idref" href="zoo.language.syntax.html#binary_op"><span class="id" title="inductive">binary_op</span></a>)<br/>
 &nbsp;&nbsp;| <a id="BytesGet" class="idref" href="#BytesGet"><span class="id" title="constructor">BytesGet</span></a> | <a id="BytesEqual" class="idref" href="#BytesEqual"><span class="id" title="constructor">BytesEqual</span></a><br/>
 &nbsp;&nbsp;| <a id="Equal" class="idref" href="#Equal"><span class="id" title="constructor">Equal</span></a><br/>
 &nbsp;&nbsp;| <a id="Alloc" class="idref" href="#Alloc"><span class="id" title="constructor">Alloc</span></a><br/>
